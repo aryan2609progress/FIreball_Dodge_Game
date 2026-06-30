@@ -128,12 +128,12 @@ It motivates me to build more exciting projects.
 
 ### 🚀 Start Game
 
-![Start Game](startgame.png)
+![Start Game](Startgame.png)
 
 ### 🎮 Gameplay
 
-![Gameplay](gameplay.png)
+![Gameplay](Gameplay.png)
 
 ### 💀 Game Over
 
-![Game Over](endgame.png)
+![Game Over](Endgame.png)
