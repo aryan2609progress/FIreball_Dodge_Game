@@ -5,11 +5,6 @@ The player controls the character using hand movements detected through a webcam
 
 ---
 
-## 📸 Preview
-
-> Gameplay screenshot will be added soon.
-
----
 
 ## ✨ Features
 
